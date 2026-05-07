@@ -26,14 +26,14 @@ Bun ใช้แทน Node.js + pnpm + ts-node ได้เกือบหม�
 ใช้ checkbox นี้ track ความคืบหน้ารายวัน
 
 ### Part 0 — Environment Setup (Day 1)
-- [ ] ติดตั้ง Bun: `curl -fsSL https://bun.sh/install | bash`
-- [ ] ตรวจสอบ: `bun --version` (ต้อง ≥ 1.1)
-- [ ] ติดตั้ง Docker Desktop + ทดสอบ `docker ps`
-- [ ] ติดตั้ง Minikube + kubectl + helm
-- [ ] ทดสอบ `minikube start` → `minikube status`
-- [ ] ทดสอบ `bunx @nestjs/cli --version`
-- [ ] ติดตั้ง VS Code extensions: Prisma, ESLint, Docker, Bun for VS Code
-- [ ] สร้าง git repo + initial commit
+- [x] ติดตั้ง Bun: `curl -fsSL https://bun.sh/install | bash`
+- [x] ตรวจสอบ: `bun --version` (ต้อง ≥ 1.1)
+- [x] ติดตั้ง Docker Desktop + ทดสอบ `docker ps`
+- [x] ติดตั้ง Minikube + kubectl + helm
+- [x] ทดสอบ `minikube start` → `minikube status`
+- [x] ทดสอบ `bunx @nestjs/cli --version`
+- [x] ติดตั้ง VS Code extensions: Prisma, ESLint, Docker, Bun for VS Code
+- [x] สร้าง git repo + initial commit
 
 ---
 
